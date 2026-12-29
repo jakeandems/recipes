@@ -37,8 +37,6 @@
   .kicker{font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin:0 0 10px}
   .hero-text h1{font-size:clamp(2rem,5.2vw,3.1rem);font-weight:800}
   .hero-text p.lede{font-size:1.13rem;color:var(--muted);margin:14px 0 0;max-width:640px}
-  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-  .hero-meta span{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.88rem;font-weight:600}
 
   /* Sticky filter bar */
   .bar{background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:22px}
@@ -189,6 +187,8 @@
     article.recipe,.recipe-detail{box-shadow:none;break-inside:avoid}
   }
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .toast{transition:none} article.recipe{transition:none} }
+.featured-head{grid-column:1/-1;padding:22px 22px 0}
+.featured-head h2{margin:0}
 </style>
 </head>
 <body>
@@ -199,24 +199,8 @@
     <p class="kicker">Field to table</p>
     <h1>Jake &amp; Em's Little Homestead Recipes</h1>
     <p class="lede">The recipes in our regular rotation, all in one place. Venison, redfish, speckled trout, walleye, panfish, pheasant, and rabbit — breakfast, lunch &amp; dinner, and apps &amp; dips.</p>
-    <div class="hero-meta">
-      <span>Breakfast</span><span>Lunch &amp; Dinner</span><span>Apps &amp; Dips</span><span>30 recipes</span>
-    </div>
   </div>
 </header>
-
-<section class="featured wrap listing-only" aria-labelledby="featured-title">
-  <div class="featured-card">
-    <img loading="lazy" decoding="async" src="r02.jpg" alt="A steaming bowl of slow cooker venison stew with tender venison, carrots, potatoes, and celery in rich gravy on a wooden table" />
-    <div class="featured-body">
-      <p class="featured-eyebrow">Featured · This week's Sunday Supper</p>
-      <h2 id="featured-title">Slow Cooker Venison Stew</h2>
-      <p class="desc">The recipe featured in this week's Sunday Supper post, pinned here at the top so it's the first thing you find. Venison shoulder, neck, or shank, seared and slow-cooked with carrots, potatoes, and celery until it pulls apart.</p>
-      <p class="r-time"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>8 hrs 20 min to 10 hrs 20 min on Low total</span></p>
-      <button class="abtn featured-open" id="featured-open" type="button">View full recipe →</button>
-    </div>
-  </div>
-</section>
 
 <div class="bar listing-only" role="region" aria-label="Filter recipes">
   <div class="bar-in">
@@ -256,6 +240,20 @@
     <p class="count" id="count" aria-live="polite">30 recipes</p>
   </div>
 </div>
+<section class="featured wrap listing-only" aria-labelledby="featured-title">
+  <div class="featured-card">
+    <div class="featured-head"><p class="featured-eyebrow">Featured · This week's Sunday Supper</p><h2 id="featured-title">Slow Cooker Venison Stew</h2></div>
+<img loading="lazy" decoding="async" src="r02.jpg" alt="A steaming bowl of slow cooker venison stew with tender venison, carrots, potatoes, and celery in rich gravy on a wooden table" />
+    <div class="featured-body">
+      
+      <p class="desc">The recipe featured in this week's Sunday Supper post, pinned here at the top so it's the first thing you find. Venison shoulder, neck, or shank, seared and slow-cooked with carrots, potatoes, and celery until it pulls apart.</p>
+      <p class="r-time"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>8 hrs 20 min to 10 hrs 20 min on Low total</span></p>
+      <button class="abtn featured-open" id="featured-open" type="button">View full recipe →</button>
+    </div>
+  </div>
+</section>
+
+
 
 <main class="wrap listing-only">
 
